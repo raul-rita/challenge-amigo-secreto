@@ -16,6 +16,11 @@
   <li>Sorteio aleatório: Ao clicar no botão "Sortear Amigo", um nome da lista será selecionado aleatoriamente e exibido na página.</li>
 </ul>
 
+<h2>Link do projeto</h2>
+
+<a href="https://raul-rita.github.io/challenge-amigo-secreto" target="_blank">Clique aqui para ver o site.</a>
+
+
 
 
 
